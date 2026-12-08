@@ -1,0 +1,25 @@
+# Design
+
+## Data flow
+
+```
+customer_orders_synthetic.csv
+        |  read in chunks
+        v
+  extract --> validate --> transform --> load --> MySQL
+                 |
+                 v
+          rejects csv (with reasons)
+```
+
+## Modules
+
+| File | Job |
+|---|---|
+| config.py | Reads .env; holds paths, chunk size, batch size |
+| logger.py | Console and file logging |
+| extract.py | Yields the CSV one chunk at a time |
+| validate.py | The 8 rules; returns clean rows and rejects with reasons |
+| transform.py | Adds Order_Amount and Customer_Segment |
+| load.py | Creates the table and loads in batches |
+| pipeline.py | Runs the steps in order and keeps running totals |
