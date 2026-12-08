@@ -1,2 +1,14 @@
-venv/
 .env
+venv/
+__pycache__/
+.pytest_cache/
+
+data/input/*
+data/rejects/*
+data/processed/*
+!data/input/.gitkeep
+!data/rejects/.gitkeep
+!data/processed/.gitkeep
+
+logs/*
+!logs/.gitkeep
