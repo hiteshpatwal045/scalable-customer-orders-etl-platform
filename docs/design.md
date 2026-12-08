@@ -16,7 +16,7 @@ customer_orders_synthetic.csv
 
 | File | Job |
 |---|---|
-| config.py | Reads .env; holds paths, chunk size, batch size |
+| config.py | Reads .env; builds the SQLAlchemy database URL and engine |
 | logger.py | Console and file logging |
 | extract.py | Yields the CSV one chunk at a time |
 | validate.py | The 8 rules; returns clean rows and rejects with reasons |
