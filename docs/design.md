@@ -23,3 +23,8 @@ customer_orders_synthetic.csv
 | transform.py | Adds Order_Amount and Customer_Segment |
 | load.py | Creates the table and loads in batches |
 | pipeline.py | Runs the steps in order and keeps running totals |
+
+
+##  Duplicate Order IDs
+Duplicates can span chunks,  so validate_chunk receives the fingerprints (64-bit hashes)
+of every Order ID seen so far. The caller adds each chunk's hashes after validating .
