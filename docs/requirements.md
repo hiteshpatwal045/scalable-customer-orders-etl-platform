@@ -10,6 +10,7 @@
        (Premium >= 50000, Gold >= 20000, Silver >= 5000, else Standard)
 - FR5: Load clean rows into MySQL
 - FR6: Print a reconciliation where read = rejected + loaded
+- FR7: Detect duplicate Order IDs across chunks; the first occurrence is kept
 
 ## Non-functional
 - NFR1: No secrets in Git; DB settings are read from .env
