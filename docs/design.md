@@ -23,6 +23,7 @@ customer_orders_synthetic.csv
 | transform.py | Adds Order_Amount and Customer_Segment |
 | load.py | Creates the table and loads in batches |
 | pipeline.py | Runs the steps in order and keeps running totals |
+| pipeline.py | Runs extract, validate and transform for every chunk, writes rejects, checks the totals |
 
 
 ##  Duplicate Order IDs
