@@ -29,3 +29,6 @@ customer_orders_synthetic.csv
 ##  Duplicate Order IDs
 Duplicates can span chunks,  so validate_chunk receives the fingerprints (64-bit hashes)
 of every Order ID seen so far. The caller adds each chunk's hashes after validating .
+
+## Tests
+tests/ holds pytest unit tests: one per validation rule, plus transform checks. Run with: python -m pytest -q
