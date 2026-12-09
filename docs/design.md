@@ -32,3 +32,8 @@ of every Order ID seen so far. The caller adds each chunk's hashes after validat
 
 ## Tests
 tests/ holds pytest unit tests: one per validation rule, plus transform checks. Run with: python -m pytest -q
+
+## Load
+- Table customer_orders (same columns as the assignment, plus state), primary key order_id
+- Loaded in batches of 10,000 rows, one transaction per batch
+- INSERT ... ON DUPLICATE KEY UPDATE, so a re-run does not create duplicates
