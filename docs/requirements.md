@@ -12,6 +12,8 @@
 - FR6: Print a reconciliation where read = rejected + loaded
 - FR7 : Detect duplicate Order IDs across chunks; the first occurrence is kept
 - FR8: Convert Unit_Price to numeric, Quantity to integer and Order_Date to date befocre loading
+- FR9: Write rejected rows, with the reason, to data/rejects/rejects.csv
+- FR10: Stop the run with an error if rows read is not rejected plus clean
 
 ## Non-functional
 - NFR1: No secrets in Git; DB settings are read from .env

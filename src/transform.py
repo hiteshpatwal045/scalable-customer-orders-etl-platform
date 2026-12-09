@@ -1,6 +1,5 @@
 import pandas as pd
 
-
 def convert_types(df):
   df = df.copy()
   df["Unit_Price"] = pd.to_numeric(df["Unit_Price"])
